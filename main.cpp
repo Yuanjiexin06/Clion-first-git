@@ -11,8 +11,10 @@ int main() {
         std::cout << "i = " << i << std::endl;
     }
     std::cout << "可以打字了吗" << std::endl;
+
     std::cout << "你好，世界！" << std::endl;
 
+    std::cout << "这是一个测试。看一下git的ssh连接是怎么样子的" << std::endl;
 
     return 0;
     // TIP 请访问 <a href="https://www.jetbrains.com/help/clion/">jetbrains.com/help/clion/</a> 查看 CLion 帮助。此外，您还可以从主菜单中选择“帮助 | 学习 IDE 功能”，尝试 CLion 的交互式课次。
